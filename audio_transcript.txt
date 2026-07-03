@@ -1,0 +1,17 @@
+[
+    {
+        "start": 0.0,
+        "end": 5.0,
+        "text": "Welcome to the industrial manufacturing floor."
+    },
+    {
+        "start": 12.0,
+        "end": 18.0,
+        "text": "Here we monitor the automatic liquid filling machine."
+    },
+    {
+        "start": 35.0,
+        "end": 42.0,
+        "text": "Notice how the thermal camera flags any defective seals immediately."
+    }
+]

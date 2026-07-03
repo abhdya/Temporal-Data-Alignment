@@ -1,0 +1,18 @@
+[
+    {
+        "timestamp": 2.0,
+        "text_on_screen": "SAFETY FIRST"
+    },
+    {
+        "timestamp": 15.0,
+        "text_on_screen": "BATCH FILLER V2"
+    },
+    {
+        "timestamp": 16.5,
+        "text_on_screen": "FILLING CHAMBER ACTIVE"
+    },
+    {
+        "timestamp": 38.0,
+        "text_on_screen": "WARNING: HIGH TEMP"
+    }
+]

@@ -1,0 +1,37 @@
+[
+    {
+        "timestamp": 1.0,
+        "detected_objects": [
+            "human",
+            "hard_hat",
+            "factory"
+        ]
+    },
+    {
+        "timestamp": 14.0,
+        "detected_objects": [
+            "conveyor_belt",
+            "glass_jar"
+        ]
+    },
+    {
+        "timestamp": 17.0,
+        "detected_objects": [
+            "glass_jar",
+            "liquid_nozzle"
+        ]
+    },
+    {
+        "timestamp": 36.0,
+        "detected_objects": [
+            "robotic_arm",
+            "control_panel"
+        ]
+    },
+    {
+        "timestamp": 40.0,
+        "detected_objects": [
+            "thermal_scanner"
+        ]
+    }
+]
